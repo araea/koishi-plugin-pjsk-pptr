@@ -13,7 +13,7 @@ npm i koishi-plugin-pjsk-pptr
 
 启用插件，并安装 `puppeteer` 与 `database` 服务。`puppeteer` 依赖 Chromium，需在本机安装可被其调用的 Chromium。
 
-## 快速使用
+## 使用
 
 | 指令 | 说明 |
 | --- | --- |
@@ -33,13 +33,7 @@ npm i koishi-plugin-pjsk-pptr
 
 ## 配置
 
-| 配置项 | 类型 | 默认值 | 说明 |
-| --- | --- | --- | --- |
-| `isTextSizeAdaptationEnabled` | boolean | `true` | 根据文本长度自动调整字号与位置 |
-| `shouldSendDrawingGuideText` | boolean | `true` | 发送引导用户绘制表情包的提示文本 |
-| `shouldSendSuccessMessageAfterDrawingEmoji` | boolean | `true` | 绘制完成后发送提示 |
-| `shouldMentionUserInMessage` | boolean | `false` | 在消息中 @ 用户 |
-| `retractDelay` | number | `0` | 自动撤回延迟（秒），0 表示不撤回 |
+见[配置项](docs/config.md)。
 
 ## 限制 / 风险
 
@@ -47,5 +41,4 @@ Chromium 不可用或渲染失败时，不返回图片，仅回显表情包的�
 
 ## 链接
 
-- [设计系统](DESIGN_SYSTEM.md)
 - [MIT](LICENSE-MIT) / [Apache-2.0](LICENSE-APACHE)

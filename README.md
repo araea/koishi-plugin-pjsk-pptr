@@ -11,34 +11,10 @@ Koishi 插件：用 Project SEKAI 角色立绘生成可微调的自定义表情�
 npm i koishi-plugin-pjsk-pptr
 ```
 
-启用插件，并安装 `puppeteer` 与 `database` 服务。`puppeteer` 依赖 Chromium，需在本机安装可被其调用的 Chromium。
+需要 `puppeteer` 与 `database` 服务，并在本机安装可被 `puppeteer` 调用的 Chromium。
 
 ## 使用
 
-| 指令 | 说明 |
-| --- | --- |
-| `pjsk` | 查看指令列表 |
-| `pjsk.绘制 <文本>` | 绘制表情包，文本中 `/` 表示换行 |
-| `pjsk.列表 [角色]` | 按角色分类；带上角色则展开它的全部表情 |
-| `pjsk.列表 -a` | 一次列出全部表情包 |
-| `pjsk.调整` | 查看可用的微调指令 |
-| `pjsk.调整.文本 <内容>` | 修改文本 |
-| `pjsk.调整.字号 <大/小>` | 字号增减 |
-| `pjsk.调整.行距 <大/小>` | 行间距增减 |
-| `pjsk.调整.位置 <上/下/左/右>` | 移动文本 |
-| `pjsk.调整.曲线 <开/关>` | 开关文本曲线 |
-| `pjsk.调整.角色 [ID]` | 更换角色，`-r` 随机 |
+`pjsk.绘制 <文本>` 绘制表情包，`/` 表示换行；`pjsk.调整` 查看微调指令。
 
-`pjsk.绘制` 选项：`-n <ID>` 指定表情（缺省随机），`-x` / `-y` 调整位置，`-r` 旋转，`-s` 字号，`-l` 行间距，`-c` 文本曲线。每人最近一次绘制的参数会保存，供 `pjsk.调整.*` 增量修改。
-
-## 配置
-
-见[配置项](docs/config.md)。
-
-## 限制 / 风险
-
-Chromium 不可用或渲染失败时，不返回图片，仅回显表情包的文字参数。
-
-## 链接
-
-- [MIT](LICENSE-MIT) / [Apache-2.0](LICENSE-APACHE)
+[指令与选项](docs/commands.md) · [配置项](docs/config.md) · [MIT](LICENSE-MIT) / [Apache-2.0](LICENSE-APACHE)
